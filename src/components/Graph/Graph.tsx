@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState, useRef } from 'react';
-import { ReactFlow, Background, Controls, Edge, MarkerType, Node, NodeChange, applyNodeChanges, Panel } from '@xyflow/react';
+import { ReactFlow, Background, Controls, Edge, MarkerType, Node, Panel } from '@xyflow/react';
+import type { NodeChangeset } from '@xyflow/react';
 import type { CSSProperties } from 'react';
 import '@xyflow/react/dist/style.css';
 import styles from './Graph.module.css';
@@ -182,8 +183,8 @@ export default function Graph({ data, url, name }: GraphProps) {
   }, []);
 
   const onNodesChange = useCallback(
-   (changes: NodeChange[]) => {
-    setNodes((changed) => applyNodeChanges(changes, changed));
+   (changes: NodeChangeset) => {
+    setNodes((changed) => changes.applyTo(changed));
    },
    [setNodes]
   )
@@ -377,7 +378,7 @@ const referenceRows = Array.isArray(nodeInfo?.references)
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', padding: '20px' }}>
       <div ref={reactFlowWrapper} style={{ width: '100%', maxWidth: '100vw', height: graphHeight, border: '1px solid #ccc', backgroundColor: appTheme === 'dark' ? '#333' : '#fff' }}>
         <ReactFlow
-          colorMode={appTheme === 'dark' ? 'dark' : 'light'}
+          forceColorMode={appTheme === 'dark' ? 'dark' : 'light'}
           nodes={nodes}
           edges={edges}
           onNodeClick={displayNodeInfo}
