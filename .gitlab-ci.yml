@@ -30,7 +30,7 @@ test:
 .docker-job: &docker-job
   stage: release
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     - mkdir -p /kaniko/.docker
