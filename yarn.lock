@@ -2760,7 +2760,7 @@ __metadata:
     react-modal: "npm:^3.16.3"
     react-router: "npm:^8.5.5"
     react-select: "npm:^5.10.2"
-    react-spinners: "npm:^0.18.0"
+    react-spinners: "npm:^0.20.0"
     typescript: "npm:^6.0.3"
     vite: "npm:^8.4.6"
     vite-plugin-eslint: "npm:^1.8.1"
@@ -4067,13 +4067,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-spinners@npm:^0.18.0":
-  version: 0.18.0
-  resolution: "react-spinners@npm:0.18.0"
+"react-spinners@npm:^0.20.0":
+  version: 0.20.0
+  resolution: "react-spinners@npm:0.20.0"
   peerDependencies:
-    react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/8379d22f3396319e3c3f1e5d651415224dcfdd5ab8df0b39bd4e00545b1693ffff852e3802faaeb78c21f005e21174b60885f10a4a560378eb0e9eeca22a142f
+    react: ^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/3b901df09aedeab60341404ea02b038b3ba8354f7a39fc48afcf8c963284c67a10be918ad76c8d592e32b4e15ff217d73ceb7265d1c6252a0fdcfc1781cdd27e
   languageName: node
   linkType: hard
 
